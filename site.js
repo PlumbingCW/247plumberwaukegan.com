@@ -9,6 +9,7 @@
     window.addEventListener('resize',function(){if(window.innerWidth>768){closeM();}});}
   d.querySelectorAll('.acc-item').forEach(function(it){
     var btn=it.querySelector('.acc-head'), body=it.querySelector('.acc-body');
+    if (!btn || !body) return;
     if(it.classList.contains('open')){body.style.maxHeight=body.scrollHeight+'px';}
     btn.addEventListener('click',function(){
       var open=it.classList.toggle('open');
